@@ -4,6 +4,8 @@ DigiSkills 3.0 - Hands-on Exercise No. 1
 
 A static Todo Application using HTML and CSS.
 
+Live Demo: https://abdulqadeerhemmat-rgb.github.io/Todo-Application/
+
 ## Features
 - Add New Task form with Task Title, Due Date and Priority
 - Filter buttons: All, Active, Completed
