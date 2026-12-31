@@ -1,38 +1,91 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>My Todo App</title>
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Daily Tasks</title>
   <link rel="stylesheet" href="CSS/style.css">
 </head>
 <body>
 
-  <div class="box">
-    <h1>My Todo List</h1>
+<header>
+  <h1>My Daily Tasks</h1>
+  <p>Organize and track your daily tasks</p>
+</header>
 
-    <input type="text" id="taskInput" placeholder="Write your task here...">
-    <button onclick="addTask()">Add Task</button>
+<main>
+  <!-- Part 1: Form -->
+  <section class="form-section">
+    <h2>Add New Task</h2>
+    <form>
+      <input type="text" placeholder="Task Title" required>
+      <input type="date">
+      <select>
+        <option>Low</option>
+        <option>Medium</option>
+        <option>High</option>
+      </select>
+      <button type="submit">Add Task</button>
+    </form>
+  </section>
 
-    <ul id="taskList"></ul>
-  </div>
+  <!-- Filter Buttons -->
+  <section class="filter-section">
+    <button>All</button>
+    <button>Active</button>
+    <button>Completed</button>
+  </section>
 
-<script>
-function addTask() {
-  let input = document.getElementById("taskInput");
-  let text = input.value;
-  if (text === "") return;
+  <!-- Part 1: Task List - 5 Sample Tasks -->
+  <section class="task-section">
+    <ul>
+      <li>
+        <input type="checkbox">
+        <span class="task-title">Complete HTML Assignment</span>
+        <span class="priority high">High</span>
+        <span class="date">2027-01-02</span>
+        <button>Edit</button>
+        <button>Delete</button>
+      </li>
+      <li class="completed">
+        <input type="checkbox" checked>
+        <span class="task-title">Read DigiSkills Lecture</span>
+        <span class="priority low">Low</span>
+        <span class="date">2027-01-01</span>
+        <button>Edit</button>
+        <button>Delete</button>
+      </li>
+      <li>
+        <input type="checkbox">
+        <span class="task-title">Practice CSS Flexbox</span>
+        <span class="priority medium">Medium</span>
+        <span class="date">2027-01-03</span>
+        <button>Edit</button>
+        <button>Delete</button>
+      </li>
+      <li>
+        <input type="checkbox">
+        <span class="task-title">Push Project to GitHub</span>
+        <span class="priority high">High</span>
+        <span class="date">2027-01-02</span>
+        <button>Edit</button>
+        <button>Delete</button>
+      </li>
+      <li class="completed">
+        <input type="checkbox" checked>
+        <span class="task-title">Revise Git Commands</span>
+        <span class="priority low">Low</span>
+        <span class="date">2026-12-31</span>
+        <button>Edit</button>
+        <button>Delete</button>
+      </li>
+    </ul>
+  </section>
+</main>
 
-  let li = document.createElement("li");
-  li.textContent = text;
-
-  li.onclick = function() {
-    li.remove();
-  };
-
-  document.getElementById("taskList").appendChild(li);
-  input.value = "";
-}
-</script>
+<footer>
+  <p>My Daily Tasks | DigiSkills 3.0 - Batch 05</p>
+</footer>
 
 </body>
 </html>

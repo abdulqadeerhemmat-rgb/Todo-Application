@@ -1,44 +1,101 @@
-body {
-  background: #f0f0f0;
-  font-family: Arial;
-  display: flex;
-  justify-content: center;
-  margin-top: 50px;
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
 }
-.box {
+
+body {
+  background: #f2f2f2;
+  margin: 0;
+}
+
+header {
+  background: #2d6a4f;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+main {
+  max-width: 800px;
+  margin: 20px auto;
   background: white;
   padding: 20px;
-  width: 350px;
   border-radius: 10px;
-  text-align: center;
 }
-input {
+
+form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+input, select, button {
   padding: 10px;
-  width: 200px;
 }
+
 button {
-  padding: 10px;
-  background: green;
+  background: #2d6a4f;
   color: white;
   border: none;
   cursor: pointer;
+  border-radius: 5px;
 }
+
+.filter-section {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
 li {
+  display: flex;
+  gap: 10px;
+  align-items: center;
   background: #eee;
   padding: 10px;
   margin-top: 10px;
-  list-style: none;
-  cursor: pointer;
+  border-radius: 5px;
+  flex-wrap: wrap;
 }
-@media (max-width: 480px){
-    .box {
-        width: 90%;
-        padding: 15px;
-    }
-    input{
-        width:65%;
-    }
-    button{
-        width: 25%;
-    }
+
+.priority {
+  padding: 3px 8px;
+  border-radius: 5px;
+  color: white;
+  font-size: 12px;
+}
+
+.low { background: green; }
+.medium { background: orange; }
+.high { background: red; }
+
+.completed .task-title {
+  text-decoration: line-through;
+  color: gray;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  color: #555;
+}
+
+/* Part 3: Responsive */
+@media (max-width: 600px) {
+  main {
+    margin: 10px;
+    padding: 15px;
+  }
+  form {
+    flex-direction: column;
+  }
+  li {
+    flex-direction: column;
+    align-items: flex-start;
+  }
 }
